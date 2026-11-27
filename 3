@@ -1,0 +1,25 @@
+// ========================================== Задание 3.
+
+// Первая версия (только победы и ничьи)
+int rating(int wins, int draws) {
+    if (wins < 0 || draws < 0) return -1; // Проверка на неверные данные
+    return 3 * wins + draws;
+}
+
+// Вторая версия (победы, ничьи и штрафы)
+int rating(int wins, int draws, int penalties) {
+    // Проверяем, что все данные верные (не отрицательные)
+    if (wins < 0  draws < 0  penalties < 0) return -1;
+
+    // Считаем базовый рейтинг
+    int baseRating = 3 * wins + draws;
+
+    // Вычитаем штрафы
+    int finalRating = baseRating - penalties;
+
+    // Рейтинг не должен быть ниже 0
+    if (finalRating < 0) {
+        return 0;
+    }
+    return finalRating;
+}
