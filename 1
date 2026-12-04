@@ -7,7 +7,7 @@ using namespace std;
 int matchPoints(int wins, int draws, int losses) {
     // Проверка на неотрицательность всех трех чисел
     // Если хотя бы одно отрицательное — возвращаем -1
-    if (wins < 0  draws < 0  losses < 0) {
+    if (wins < 0 || draws < 0 || losses < 0) {
         return -1;
     }
 
