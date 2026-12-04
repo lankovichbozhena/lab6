@@ -9,7 +9,8 @@ int rating(int wins, int draws) {
 // Вторая версия (победы, ничьи и штрафы)
 int rating(int wins, int draws, int penalties) {
     // Проверяем, что все данные верные (не отрицательные)
-    if (wins < 0  draws < 0  penalties < 0) return -1;
+    if (wins < 0 || draws < 0 || penalties < 0)
+    return -1;
 
     // Считаем базовый рейтинг
     int baseRating = 3 * wins + draws;
