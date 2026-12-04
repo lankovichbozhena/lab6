@@ -4,7 +4,7 @@
 // Если при вызове функции их не передать, программа автоматически подставит 5 и 20.
 int prize(int points, int multiplier = 5, int minimum = 20) {
     // Проверка на отрицательные значения
-    if (points < 0  multiplier < 0  minimum < 0) {
+    if (points < 0 || multiplier < 0 || minimum < 0) {
         return -1;
     }
 
